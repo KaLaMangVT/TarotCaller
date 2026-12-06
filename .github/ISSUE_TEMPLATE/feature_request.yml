@@ -1,0 +1,20 @@
+name: Idea or request / เสนอไอเดีย
+description: Suggest a new feature or a change. / เสนอความสามารถใหม่หรือสิ่งที่อยากให้ปรับ
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / ไอเดียของคุณ
+      description: What would you like TarotCaller to do? / อยากให้ TarotCaller ทำอะไรได้
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How would you use it? / จะเอาไปใช้ตอนไหน
+      description: A moment in your stream where it would help. / สถานการณ์ในไลฟ์ที่อยากใช้
+  - type: textarea
+    id: media
+    attributes:
+      label: Pictures or examples / ภาพหรือตัวอย่าง

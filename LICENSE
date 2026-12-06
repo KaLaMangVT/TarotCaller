@@ -1,0 +1,93 @@
+TarotCaller — End User License Agreement (EULA)
+
+Copyright (c) 2026 KaLaMangVT. All rights reserved.
+
+TarotCaller ("the Software") is commercial software. It is licensed, not sold.
+By installing or using the Software you agree to these terms. If you do not
+agree, do not install or use it.
+
+1. Where you may get it
+
+   The Software is distributed only by KaLaMangVT:
+   - the Microsoft Store, and
+   - test builds (for example the portable TarotCaller.exe) published by
+     KaLaMangVT on https://github.com/KaLaMangVT/TarotCaller/releases or
+     shared by KaLaMangVT directly.
+
+   A copy from anywhere else is not licensed.
+
+2. What you may do
+
+   - Install and use the Software on computers you own or control.
+   - Use it in your live streams, videos and other content, including content
+     that earns you money. Your streams and recordings are yours.
+   - Share the official download links above.
+
+   A Microsoft Store copy is licensed under the Microsoft Standard Application
+   License Terms together with these terms. A test build is free to use for
+   testing and feedback; KaLaMangVT may stop providing it or ask you to move to
+   the Microsoft Store version at any time.
+
+3. What you may not do
+
+   - Copy, re-upload, share or distribute the Software or its files, except
+     through the official links above.
+   - Sell, rent, lend, sublicense or offer the Software as a service, alone or
+     as part of another product.
+   - Modify, translate, decompile, disassemble or reverse engineer the
+     Software, or extract its source code, except where the law gives you that
+     right regardless of this agreement.
+   - Remove or change any copyright, trademark or license notice.
+   - Use the TarotCaller name or logo in a way that suggests KaLaMangVT
+     endorses you or your product.
+
+4. Your content
+
+   Card pictures, fonts, backgrounds, sounds and other files you add remain
+   yours (or their owners'). You are responsible for having the right to use
+   them.
+
+5. Third-party material
+
+   - The built-in Rider–Waite card pictures (illustrated by Pamela Colman
+     Smith, first published 1909) are in the public domain.
+   - The Software includes open-source components (such as Electron), each
+     under its own license. Those licenses apply to those components only.
+
+6. Privacy
+
+   See PRIVACY.md: https://github.com/KaLaMangVT/TarotCaller/blob/main/PRIVACY.md
+
+7. Updates and support
+
+   KaLaMangVT may release updates but is not obliged to. Bug reports and
+   suggestions are welcome at https://github.com/KaLaMangVT/TarotCaller/issues.
+   By sending feedback you allow KaLaMangVT to use it to improve the Software,
+   with no obligation to you.
+
+8. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT, TO THE EXTENT
+   PERMITTED BY LAW.
+
+9. Limitation of liability
+
+   TO THE EXTENT PERMITTED BY LAW, KALAMANGVT IS NOT LIABLE FOR ANY INDIRECT,
+   INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR LOSS OF DATA, PROFITS OR
+   REVENUE, ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE. THE TOTAL
+   LIABILITY OF KALAMANGVT IS LIMITED TO THE AMOUNT YOU PAID FOR THE SOFTWARE.
+
+10. Termination
+
+   This license ends automatically if you break these terms. You must then
+   stop using the Software and delete all copies.
+
+11. Other
+
+   If any part of this agreement cannot be enforced, the rest stays in effect.
+   Nothing in this agreement limits rights you have under consumer law where
+   you live.
+
+Contact: https://github.com/KaLaMangVT/TarotCaller/issues

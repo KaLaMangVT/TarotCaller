@@ -1,0 +1,59 @@
+name: Bug report / แจ้งบัค
+description: Something does not work as it should. / มีบางอย่างทำงานไม่ถูกต้อง
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make TarotCaller better! English or Thai is fine.
+        ขอบคุณที่ช่วยให้ TarotCaller ดีขึ้น เขียนภาษาไทยหรืออังกฤษก็ได้
+  - type: input
+    id: version
+    attributes:
+      label: TarotCaller version / เวอร์ชัน
+      description: Bottom right of the Controller. / ดูได้ที่มุมขวาล่างของ Controller
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Which version? / ใช้เวอร์ชันไหน
+      options:
+        - Microsoft Store
+        - Portable (TarotCaller.exe)
+    validations:
+      required: true
+  - type: dropdown
+    id: window
+    attributes:
+      label: Where does it happen? / เกิดที่หน้าต่างไหน
+      multiple: true
+      options:
+        - Launcher
+        - Controller
+        - Table
+        - Display / OBS
+        - Viewers / live chat
+        - Controller on a phone / มือถือ
+        - Other / อื่นๆ
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / เกิดอะไรขึ้น
+      description: What you did, what you expected, and what happened instead. / ทำอะไร คาดว่าจะเกิดอะไร และเกิดอะไรขึ้นจริง
+      placeholder: |
+        1. Opened the virtual deck and pressed "Spread / close the fan"
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshot or video / ภาพหน้าจอหรือวิดีโอ
+      description: Drag files here. Hide anything private (names, chat). / ลากไฟล์มาวางได้ ปิดข้อมูลส่วนตัวก่อน
+  - type: input
+    id: system
+    attributes:
+      label: Windows version, OBS version / เวอร์ชัน Windows และ OBS
+      placeholder: "Windows 11 24H2, OBS 31"

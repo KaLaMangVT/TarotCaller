@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: User guide / คู่มือการใช้งาน
+    url: https://github.com/KaLaMangVT/TarotCaller/blob/main/docs/guide.md
+    about: How each window and feature works. / วิธีใช้แต่ละหน้าต่างและความสามารถ
+  - name: KaLaMangVT on YouTube
+    url: https://www.youtube.com/@KaLaMangVT
+    about: Videos and news. / วิดีโอและข่าวสาร
